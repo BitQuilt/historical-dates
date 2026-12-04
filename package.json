@@ -1,0 +1,14 @@
+{
+  "name": "historical-dates",
+  "version": "0.1.0",
+  "description": "Dates as old records write them: Roman numerals, the Julian and Gregorian calendars, the day of the week, Easter, the French Republican calendar, and the year that began on Lady Day. A code problem on BitQuilt.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test checks/*/*.test.js"
+  }
+}

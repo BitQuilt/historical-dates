@@ -1,0 +1,3 @@
+#!/bin/sh
+# This piece's check: the tests in this folder, run by Node's own test runner, with nothing to install.
+exec node --test "$(dirname "$0")"/*.test.js
